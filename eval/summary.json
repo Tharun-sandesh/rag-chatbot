@@ -1,0 +1,15 @@
+{
+  "run_at_utc": "2026-12-26T10:00:09.557457+00:00",
+  "question_count": 12,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "generation_model": "openai/gpt-oss-120b",
+  "top_k": 6,
+  "faithfulness": 0.86875,
+  "answer_relevancy": 0.7690416948979611,
+  "answer_correctness": 0.7625174198529416,
+  "scored_counts": {
+    "faithfulness": 12,
+    "answer_relevancy": 12,
+    "answer_correctness": 12
+  }
+}

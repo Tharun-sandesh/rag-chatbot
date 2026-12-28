@@ -2,15 +2,16 @@
 import streamlit as st
 from src import config
 from src.rag import RagBot
+from src.ingest import build_index
 
 st.set_page_config(page_title="College Policy Assistant", page_icon="🎓", layout="wide")
 st.title("🎓 College Policy Assistant")
 
 
-@st.cache_resource          # load the models once, not on every click
+@st.cache_resource          # runs once when the server starts
 def get_bot():
+    build_index()           # create the index from data/*.md
     return RagBot()
-
 
 def show(message):
     with st.chat_message(message["role"]):

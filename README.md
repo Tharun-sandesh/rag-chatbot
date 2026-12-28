@@ -1,4 +1,5 @@
 # College Policy Assistant (RAG)
+**🚀 Live Demo:** [Try the chatbot](https://rag-chatbot-yev75fge7mvvf6r9scaxcv.streamlit.app/)
 LangChain, Groq, Hugging Face embeddings, ChromaDB, Streamlit, RAGAS.
 
 ## Architecture
